@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratoryinn | Triple Accredited Scientific & Lab Supplies SADC</title>
+    <meta name="description" content="Premium distributor of Triple Accredited ISO laboratory chemicals, glassware, mining assays, and protective equipment. Supplying schools, mines, and universities across Southern Africa.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans (Clean Modern Sans) & Syne (Geometric Precision Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['Syne', 'sans-serif'],
+                    },
+                    colors: {
+                        clinical: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bddbfc',
+                            300: '#90befa',
+                            400: '#5c98f7',
+                            500: '#2563eb', // Precise scientific blue
+                            600: '#1d4ed8',
+                            700: '#1e40af', // Cobalt blue
+                            800: '#1e3a8a',
+                            900: '#172554',
+                            950: '#080e26',
+                        },
+                        amberAccent: {
+                            50: '#fefbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#eab308', // Clinical amber/yellow accent from flyer
+                            600: '#ca8a04',
+                            700: '#a16207',
+                        },
+                        neutralLab: {
+                            clean: '#FFFFFF',
+                            slate: '#F8FAFC',
+                            charcoal: '#0F172A',
+                            border: 'rgba(37, 99, 235, 0.08)',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-bottom: 1px solid rgba(37, 99, 235, 0.06);
+        }
+        .lab-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            box-shadow: 0 4px 30px -10px rgba(148, 163, 184, 0.12);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .lab-card:hover {
+            border-color: rgba(37, 99, 235, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 30px 50px -15px rgba(37, 99, 235, 0.08);
+        }
+        .text-gradient-clinical {
+            background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Reveal animation states */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom dynamic scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8FAFC;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+<body class="bg-neutralLab-slate text-slate-800 font-sans selection:bg-clinical-500 selection:text-white antialiased overflow-x-hidden">
+
+    <!-- Sticky Navigation Header -->
+    <header class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300 py-4" id="mainHeader">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            
+            <!-- Brand Logo constructed to closely mirror client asset -->
+            <a href="#" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-clinical-500 rounded-lg p-1" aria-label="Laboratoryinn Home">
+                <div class="relative w-12 h-12 flex items-center justify-center transition-all duration-300 group-hover:scale-105">
+                    <!-- Accurate SVG replication of Laboratoryinn Flask + supporting ring logo -->
+                    <svg viewBox="0 0 100 100" class="w-full h-full" aria-hidden="true">
+                        <!-- Fluid background crescent ring (flyer brand signature) -->
+                        <path d="M 25,60 C 25,72 40,82 55,80 C 72,78 78,66 78,55 C 78,55 74,58 68,58 C 58,58 52,52 52,52 C 52,52 48,58 35,60 Z" fill="#2563eb" opacity="0.15"/>
+                        
+                        <!-- Core chemical flask outline -->
+                        <path d="M 50,22 L 50,30" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 43,30 L 57,30" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 46,30 L 46,45 L 34,68 C 31,74 35,80 42,80 L 58,80 C 65,80 69,74 66,68 L 54,45 L 54,30" fill="none" stroke="#1e40af" stroke-width="3.5" stroke-linejoin="round"/>
+                        
+                        <!-- Scientific bubbles inside flask (Flyer visual mark) -->
+                        <circle cx="50" cy="54" r="3.5" fill="#eab308" />
+                        <circle cx="44" cy="65" r="4.5" fill="#2563eb" />
+                        <circle cx="56" cy="68" r="3" fill="#2563eb" />
+                        <circle cx="50" cy="72" r="5" fill="#eab308" />
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display font-black text-xl tracking-tight leading-none text-slate-900">laboratoryinn</span>
+                    <span class="text-[9px] uppercase tracking-[0.22em] text-clinical-600 font-bold leading-none mt-1">accrued scientific supplies</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu Links -->
+            <nav class="hidden md:flex items-center gap-8" aria-label="Main Navigation">
+                <a href="#accreditations" class="text-sm font-semibold text-slate-600 hover:text-clinical-600 transition-colors duration-200">Accreditations</a>
+                <a href="#catalog" class="text-sm font-semibold text-slate-600 hover:text-clinical-600 transition-colors duration-200">Product Categories</a>
+                <a href="#configurator" class="text-sm font-semibold text-slate-600 hover:text-clinical-600 transition-colors duration-200">Procurement Setup</a>
+                <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-clinical-600 transition-colors duration-200">Regional Reach</a>
+                <a href="#contact" class="text-sm font-semibold text-slate-600 hover:text-clinical-600 transition-colors duration-200">Contact Us</a>
+            </nav>
+
+            <!-- CTA Actions (Phone hotline & WhatsApp Quote) -->
+            <div class="hidden md:flex items-center gap-6">
+                <a href="tel:+263788088404" class="flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-clinical-600 transition-colors" aria-label="Call Laboratoryinn Support">
+                    <svg class="w-3.5 h-3.5 text-clinical-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    078 808 8404
+                </a>
+                <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I%20would%20like%20to%20request%20a%20catalog%20quote." target="_blank" rel="noopener noreferrer" class="relative group overflow-hidden px-5 py-2.5 rounded-xl bg-clinical-600 text-white font-bold text-xs uppercase tracking-wider hover:bg-clinical-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-clinical-500 shadow-md shadow-clinical-500/10">
+                    <span class="relative z-10 flex items-center gap-2">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.637-1.03-5.115-2.903-6.989-1.873-1.873-4.351-2.901-6.986-2.902-5.441 0-9.865 4.421-9.869 9.867-.001 1.745.469 3.447 1.36 4.965l-.973 3.553 3.683-.965zm11.233-7.518c-.288-.144-1.705-.842-1.968-.938-.264-.096-.456-.144-.648.144-.192.288-.744.938-.912 1.128-.168.192-.336.216-.624.072-1.359-.679-2.274-1.213-3.111-2.651-.22-.378.22-.35.631-1.162.064-.132.032-.248-.016-.344-.048-.096-.456-1.096-.624-1.5-.164-.395-.333-.341-.456-.347-.119-.006-.256-.008-.393-.008s-.36.052-.548.256c-.188.204-.72.704-.72 1.716 0 1.012.736 1.988.837 2.124.102.136 1.448 2.21 3.507 3.097.49.211.873.338 1.171.433.493.157.943.134 1.299.081.397-.059 1.706-.697 1.946-1.371.24-.675.24-1.253.168-1.371-.071-.118-.264-.192-.552-.336z"/></svg>
+                        Request Quote
+                    </span>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button class="md:hidden p-2 rounded-lg text-slate-700 hover:text-slate-900 focus:outline-none" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+                <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path class="menu-line-1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16"/>
+                    <path class="menu-line-2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16"/>
+                    <path class="menu-line-3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Slide-out Menu -->
+        <div class="md:hidden hidden absolute top-20 left-0 w-full bg-white/98 backdrop-blur-2xl border-b border-slate-200 flex flex-col px-6 py-8 gap-6 transition-all duration-300" id="mobileMenu">
+            <nav class="flex flex-col gap-5 text-lg font-semibold" aria-label="Mobile Navigation">
+                <a href="#accreditations" class="text-slate-700 hover:text-clinical-600 transition-colors mobile-link">Accreditations</a>
+                <a href="#catalog" class="text-slate-700 hover:text-clinical-600 transition-colors mobile-link">Product Categories</a>
+                <a href="#configurator" class="text-slate-700 hover:text-clinical-600 transition-colors mobile-link">Procurement Setup</a>
+                <a href="#about" class="text-slate-700 hover:text-clinical-600 transition-colors mobile-link">Regional Reach</a>
+                <a href="#contact" class="text-slate-700 hover:text-clinical-600 transition-colors mobile-link">Contact</a>
+            </nav>
+            
+            <div class="h-[1px] bg-slate-200 my-2"></div>
+            
+            <div class="flex flex-col gap-4">
+                <a href="tel:+263788088404" class="flex items-center gap-3 text-sm font-semibold text-slate-600 hover:text-clinical-600">
+                    <svg class="w-5 h-5 text-clinical-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    +263 78 808 8404
+                </a>
+                <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="w-full text-center py-4 rounded-xl bg-clinical-600 text-white font-bold text-sm uppercase tracking-wider flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.637-1.03-5.115-2.903-6.989-1.873-1.873-4.351-2.901-6.986-2.902-5.441 0-9.865 4.421-9.869 9.867-.001 1.745.469 3.447 1.36 4.965l-.973 3.553 3.683-.965zm11.233-7.518c-.288-.144-1.705-.842-1.968-.938-.264-.096-.456-.144-.648.144-.192.288-.744.938-.912 1.128-.168.192-.336.216-.624.072-1.359-.679-2.274-1.213-3.111-2.651-.22-.378.22-.35.631-1.162.064-.132.032-.248-.016-.344-.048-.096-.456-1.096-.624-1.5-.164-.395-.333-.341-.456-.347-.119-.006-.256-.008-.393-.008s-.36.052-.548.256c-.188.204-.72.704-.72 1.716 0 1.012.736 1.988.837 2.124.102.136 1.448 2.21 3.507 3.097.49.211.873.338 1.171.433.493.157.943.134 1.299.081.397-.059 1.706-.697 1.946-1.371.24-.675.24-1.253.168-1.371-.071-.118-.264-.192-.552-.336z"/></svg>
+                    Send Instant Order
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Wrapper -->
+    <main class="relative z-10 pt-16">
+
+        <!-- Ambient Laboratory Soft Teal Backdrop Glows -->
+        <div class="absolute top-[8%] left-[-10%] w-[45%] h-[45%] rounded-full bg-clinical-200/30 blur-[130px] pointer-events-none"></div>
+        <div class="absolute top-[40%] right-[-10%] w-[45%] h-[45%] rounded-full bg-amberAccent-200/10 blur-[130px] pointer-events-none"></div>
+
+        <!-- Hero Section -->
+        <section class="relative min-h-[92vh] flex items-center py-12 md:py-20 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Hero Column -->
+                <div class="lg:col-span-7 space-y-8 text-left reveal">
+                    <!-- Standard ISO Cert Tag -->
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-xs font-bold tracking-wide text-clinical-700 uppercase shadow-sm">
+                        <span class="flex h-2 w-2 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Triple ISO Accredited Distribution
+                    </div>
+
+                    <!-- Majestic Title -->
+                    <h1 class="font-display text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-extrabold leading-[1.08] tracking-tight text-slate-950">
+                        Pristine Grade.<br>
+                        <span class="text-gradient-clinical">Uncompromised</span><br>
+                        Accreditation.
+                    </h1>
+
+                    <p class="text-slate-600 text-sm sm:text-base md:text-lg max-w-xl leading-relaxed">
+                        Supplying premium triple-accredited analytical chemicals, precise quartz glassware, complex mining assays, and robust safety wear across schools, mines, and universities throughout Southern Africa.
+                    </p>
+
+                    <!-- Primary Hero CTAs -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#catalog" class="group flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-clinical-600 hover:bg-clinical-700 text-white font-bold text-xs uppercase tracking-widest transition-all shadow-lg shadow-clinical-500/10">
+                            Explore Catalog
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                        </a>
+                        <a href="#configurator" class="flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 hover:text-clinical-600 hover:border-clinical-300 font-bold text-xs uppercase tracking-widest transition-all shadow-sm">
+                            <svg class="w-4 h-4 text-clinical-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                            Sector Configurator
+                        </a>
+                    </div>
+
+                    <!-- Quick Support Metrics -->
+                    <div class="pt-8 border-t border-slate-200 grid grid-cols-3 gap-4">
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-950">Triple</p>
+                            <p class="text-[9px] text-slate-500 font-bold uppercase tracking-widest mt-1">ISO Accredited</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-950">100%</p>
+                            <p class="text-[9px] text-slate-500 font-bold uppercase tracking-widest mt-1">Certified Batching</p>
+                        </div>
+                        <div>
+                            <p class="font-display text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-950">SADC</p>
+                            <p class="text-[9px] text-slate-500 font-bold uppercase tracking-widest mt-1">Broad Regional Supply</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Column: Premium Interactive Chemical Element Visual -->
+                <div class="lg:col-span-5 relative w-full aspect-square max-w-[440px] mx-auto lg:max-w-none reveal">
+                    <!-- Soft spin glow background -->
+                    <div class="absolute inset-2 rounded-full bg-gradient-to-tr from-clinical-200 to-amberAccent-200 opacity-20 blur-3xl animate-pulse-slow"></div>
+                    
+                    <!-- Main Window -->
+                    <div class="relative w-full h-full rounded-2xl bg-white p-3 shadow-xl flex items-center justify-center border border-slate-100">
+                        <div class="relative w-full h-full rounded-xl bg-slate-50 overflow-hidden flex flex-col justify-between p-6 shadow-inner">
+                            <div class="flex justify-between items-start">
+                                <span class="text-[9px] font-bold tracking-widest uppercase text-slate-400">ISO Batch Compliance Control</span>
+                                <span class="bg-clinical-100 text-clinical-800 text-[9px] font-bold tracking-wider px-2.5 py-1 rounded-full uppercase border border-clinical-200 shadow-sm">Accredited</span>
+                            </div>
+                            
+                            <!-- Middle Periodic Table Card Representation -->
+                            <div class="my-auto py-8 flex flex-col items-center">
+                                <div class="w-24 h-24 rounded-xl bg-white border border-slate-200 shadow-md flex flex-col justify-between p-3.5 transition-transform duration-300 hover:scale-105 relative overflow-hidden group">
+                                    <div class="absolute top-0 left-0 w-1.5 h-full bg-clinical-500"></div>
+                                    <div class="flex justify-between items-start text-slate-400 text-[10px] font-bold">
+                                        <span>90.1</span>
+                                        <span>79</span>
+                                    </div>
+                                    <span class="text-3xl font-display font-black text-clinical-700 text-center">Au</span>
+                                    <span class="text-[8px] font-bold text-slate-500 uppercase tracking-widest text-center">Gold Assay</span>
+                                </div>
+                                <h3 class="font-display font-bold text-base text-slate-950 mt-8 mb-1.5">Assay Compliance Engine</h3>
+                                <p class="text-xs text-slate-500 text-center max-w-[230px]">Standardizing reagent calibration matrices for minerals analysis across the continent.</p>
+                            </div>
+
+                            <div class="bg-white rounded-xl p-3 flex items-center justify-between border border-slate-200 text-xs shadow-sm">
+                                <div class="flex items-center gap-2.5">
+                                    <!-- Double tick icon -->
+                                    <svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                    <div>
+                                        <p class="font-bold text-slate-900">Triple Accreditation Check</p>
+                                        <p class="text-[10px] text-slate-400 font-semibold mt-0.5">Approved batch parameters</p>
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-extrabold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-100 uppercase">ISO Cert</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Triple ISO Accreditation Panel -->
+        <section id="accreditations" class="py-20 bg-white border-y border-slate-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="max-w-3xl mx-auto text-center mb-14 space-y-4 reveal">
+                    <span class="text-xs font-bold tracking-widest text-brand-600 uppercase">Accredited Standards</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-950">Accredited ISO Quality Distributors</h2>
+                    <p class="text-slate-500 text-xs sm:text-sm">We provide nothing but certified reagents, heavy machinery, and clinical safety gear compliant with the highest quality benchmarks globally.</p>
+                </div>
+
+                <!-- Three ISO Badges -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- ISO 9001 -->
+                    <div class="lab-card rounded-2xl p-6 relative overflow-hidden group reveal">
+                        <div class="absolute top-0 left-0 w-2 h-full bg-clinical-600"></div>
+                        <div class="space-y-4">
+                            <span class="text-xs font-black text-clinical-600 bg-clinical-50 border border-clinical-200/50 px-3 py-1 rounded-full uppercase">ISO 9001:2015</span>
+                            <h3 class="font-display font-bold text-lg text-slate-950">Quality Management Systems</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Ensures every phase of chemical sourcing, logistics, customer service, and technical dispatch matches rigid international quality guidelines.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ISO 17025 -->
+                    <div class="lab-card rounded-2xl p-6 relative overflow-hidden group reveal">
+                        <div class="absolute top-0 left-0 w-2 h-full bg-amberAccent-500"></div>
+                        <div class="space-y-4">
+                            <span class="text-xs font-black text-amber-700 bg-amber-50 border border-amber-200/50 px-3 py-1 rounded-full uppercase">ISO/IEC 17025</span>
+                            <h3 class="font-display font-bold text-lg text-slate-950">Laboratory Calibration Standards</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Guarantees the precision limits of laboratory glassware, diagnostic assays, and analytical instruments meet standard scientific tolerances.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ISO 14001 -->
+                    <div class="lab-card rounded-2xl p-6 relative overflow-hidden group reveal">
+                        <div class="absolute top-0 left-0 w-2 h-full bg-emerald-600"></div>
+                        <div class="space-y-4">
+                            <span class="text-xs font-black text-emerald-700 bg-emerald-50 border border-emerald-200/50 px-3 py-1 rounded-full uppercase">ISO 14001:2015</span>
+                            <h3 class="font-display font-bold text-lg text-slate-950">Environmental Management</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">
+                                Standardizes safe ecological packaging, distribution of toxic reagents, waste disposal protocols, and environmental safety bounds.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Product Categories Section -->
+        <section id="catalog" class="py-24 bg-slate-50 relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="max-w-3xl mx-auto text-center mb-16 space-y-4 reveal">
+                    <span class="text-xs font-bold tracking-widest text-brand-600 uppercase">Product Categories</span>
+                    <h2 class="font-display text-3xl md:text-5xl font-extrabold text-slate-950">Distributing Best of the Best</h2>
+                    <p class="text-slate-500 text-sm md:text-base">Fully certified chemical ranges, clinical glassware, hardware instrumentation, and robust safety wear designed to execute critical analytical experiments.</p>
+                </div>
+
+                <!-- Catalog Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Cat 1: Chemicals -->
+                    <div class="lab-card rounded-2xl p-6 flex flex-col justify-between group reveal">
+                        <div class="space-y-4">
+                            <div class="w-10 h-10 rounded-xl bg-clinical-50 border border-clinical-100 flex items-center justify-center text-clinical-600 shadow-inner">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-950 group-hover:text-clinical-600 transition-colors">Laboratory Chemicals</h3>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Pure chemical reagents, chromatography standards, analytical grades, acids, organic solvents, and specialty assay reagents for mineral extraction and quality control centers.
+                            </p>
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-4">ISO 9001 Batch Grade</span>
+                            <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I'm%20interested%20in%20Laboratory%20Chemicals." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-lg border border-slate-200 hover:bg-clinical-600 hover:text-white hover:border-transparent text-slate-700 text-xs font-bold uppercase tracking-wider transition-all duration-300">
+                                Get Chemicals Quote
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cat 2: Glassware -->
+                    <div class="lab-card rounded-2xl p-6 flex flex-col justify-between group reveal">
+                        <div class="space-y-4">
+                            <div class="w-10 h-10 rounded-xl bg-clinical-50 border border-clinical-100 flex items-center justify-center text-clinical-600 shadow-inner">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707.707M12 8a4 4 0 100 8 4 4 0 000-8z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-950 group-hover:text-clinical-600 transition-colors">Precision Glassware</h3>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Certified 3.3 Borosilicate beakers, Erlenmeyer flasks, graduated pipettes, volumetric cylinders, and custom quartz glass apparatus designed for extreme high-temperature resistance.
+                            </p>
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-4">ISO 17025 Calibrated</span>
+                            <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I'm%20interested%20in%20Precision%20Glassware." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-lg border border-slate-200 hover:bg-clinical-600 hover:text-white hover:border-transparent text-slate-700 text-xs font-bold uppercase tracking-wider transition-all duration-300">
+                                Get Glassware Quote
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cat 3: Equipment -->
+                    <div class="lab-card rounded-2xl p-6 flex flex-col justify-between group reveal">
+                        <div class="space-y-4">
+                            <div class="w-10 h-10 rounded-xl bg-clinical-50 border border-clinical-100 flex items-center justify-center text-clinical-600 shadow-inner">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-950 group-hover:text-clinical-600 transition-colors">Scientific Equipment</h3>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Assaying ovens for mine test-labs, spectrophotometers, high-precision electronic balances, centrifuges, microscopes, water purification units, and diagnostic instrumentation.
+                            </p>
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-4">ISO Factory Certified</span>
+                            <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I'm%20interested%20in%20Scientific%20Equipment." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-lg border border-slate-200 hover:bg-clinical-600 hover:text-white hover:border-transparent text-slate-700 text-xs font-bold uppercase tracking-wider transition-all duration-300">
+                                Get Equipment Quote
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Cat 4: PPE -->
+                    <div class="lab-card rounded-2xl p-6 flex flex-col justify-between group reveal bg-gradient-to-br from-[#fbfdff] to-[#f4f9ff]">
+                        <div class="space-y-4">
+                            <div class="w-10 h-10 rounded-xl bg-amberAccent-50 border border-amberAccent-100 flex items-center justify-center text-amberAccent-600 shadow-inner">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-slate-950 group-hover:text-clinical-600 transition-colors">Protective Clothing (PPE)</h3>
+                            <p class="text-slate-500 text-xs leading-relaxed">
+                                Chemical-resistant splash aprons, thick laboratory dustcoats, clinical face-masks, disposable clinical hoods, goggles, particulate respirators, and heavy-duty nitrile safety gloves.
+                            </p>
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-4">ISO Safety Graded</span>
+                            <a href="https://wa.me/263788088404?text=Hi%20Laboratoryinn,%20I'm%20interested%20in%20Protective%20Clothing%20(PPE)." target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-1.5 py-2.5 rounded-lg border border-slate-200 hover:bg-clinical-600 hover:text-white hover:border-transparent text-slate-700 text-xs font-bold uppercase tracking-wider transition-all duration-300">
+                                Get Safety Wear Quote
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Sector Procurement Configurator (Interactive Section) -->
+        <section id="configurator" class="py-24 bg-white relative overflow-hidden border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <!-- Configurator Left Panel -->
+                    <div class="lg:col-span-5 space-y-6 reveal">
+                        <span class="text-xs font-bold tracking-widest text-brand-600 uppercase">Sector Procurement Tool</span>
+                        <h2 class="font-display text-3xl md:text-5xl font-extrabold text-slate-950">Intelligent Requisition</h2>
+                        <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                            Simplify raw chemical and physical gear requisitions. Select your industry vertical and output recommended ISO grade kits, ready to export instantly as a structured RFQ draft.
+                        </p>
+                        
+                        <div class="space-y-4 pt-4 border-t border-slate-100">
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-8 h-8 rounded-lg bg-clinical-50 flex items-center justify-center text-clinical-600 border border-clinical-100 flex-shrink-0 shadow-sm">
+                                    <svg class="w-4.5 h-4.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-slate-900">Customized Vertical Arrays</h4>
+                                    <p class="text-xs text-slate-500">Separates school science apparatus from commercial mining assay reagents.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3.5">
+                                <div class="w-8 h-8 rounded-lg bg-clinical-50 flex items-center justify-center text-clinical-600 border border-clinical-100 flex-shrink-0 shadow-sm">
+                                    <svg class="w-4.5 h-4.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-semibold text-slate-900">Direct SADC Procurement Channel</h4>
+                                    <p class="text-xs text-slate-500">Automatically translates configured equipment lists into direct WhatsApp quotes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Configurator Card -->
+                    <div class="lg:col-span-7 reveal">
+                        <div class="lab-card rounded-2xl p-8 border border-slate-200 bg-white shadow-xl relative">
+                            <div class="absolute top-4 right-4 bg-amberAccent-50 text-amberAccent-700 text-[9px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded border border-amberAccent-100">
+                                Procurement Tool
+                            </div>
+                            
+                            <div class="space-y-6">
+                                <!-- Sector Selector -->
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Choose Target Industry Vertical</label>
+                                    <div class="grid grid-cols-2 gap-4">
+                                        <button onclick="setSector('mining')" id="btnMining" class="py-3 px-4 rounded-xl border border-clinical-500 text-clinical-700 bg-clinical-50 font-bold text-xs uppercase tracking-wider transition-all focus:outline-none flex items-center justify-center gap-2">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 16.625c0 .91-.5 1.7-1.25 2.125a3.3 3.3 0 01-3.5 0M19 16.625v-1.34a1 1 0 00-.293-.707l-3.28-3.28a1 1 0 00-.707-.293H12V4h3.5a1 1 0 011 1v2M19 16.625c0 .9-.5 1.68-1.25 2.1l-1.39.7a1 1 0 01-.86 0l-1.39-.7A2.34 2.34 0 0113 16.62V13.5M4 16.5V4a1 1 0 011-1h5v10m-6 3.5a2.5 2.5 0 105 0v-.88M4 16.5a2.5 2.5 0 005 0M10 13.5h3"/></svg>
+                                            Mines & Assays
+                                        </button>
+                                        <button onclick="setSector('academic')" id="btnAcademic" class="py-3 px-4 rounded-xl border border-slate-200 text-slate-500 bg-slate-50 font-bold text-xs uppercase tracking-wider transition-all focus:outline-none flex items-center justify-center gap-2">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                                            Schools & Unis
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Inputs Container -->
+                                <div class="space-y-6">
+                                    <!-- Mining Mode Requisitions -->
+                                    <div id="miningInputPanel" class="space-y-4">
+                                        <div>
+                                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="miningCapacity">Estimated Monthly Requisition Volume</label>
+                                            <select id="miningCapacity" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-xs font-semibold focus:outline-none focus:border-clinical-500 transition-all">
+                                                <option value="Low Volume (Assay Testing Labs)">Low Volume (Assay Testing Labs)</option>
+                                                <option value="Medium Volume (Active Quarry / Mine Site)">Medium Volume (Active Quarry / Mine Site)</option>
+                                                <option value="High Volume (Industrial Refining Operations)">High Volume (Industrial Refining Operations)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <!-- Academic Mode Requisitions -->
+                                    <div id="academicInputPanel" class="space-y-4 hidden">
+                                        <div>
+                                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="academicCapacity">Institution Student Intake Class</label>
+                                            <select id="academicCapacity" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-xs font-semibold focus:outline-none focus:border-clinical-500 transition-all">
+                                                <option value="Secondary Schools (O-Level & A-Level Syllabuses)">Secondary Schools (O-Level & A-Level Syllabuses)</option>
+                                                <option value="Polytechnics & Vocational Training Colleges">Polytechnics & Vocational Training Colleges</option>
+                                                <option value="Universities (Heavy Chemistry & Advanced Assaying)">Universities (Heavy Chemistry & Advanced Assaying)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Live Output Log -->
+                                <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-3">
+                                    <div class="flex justify-between items-center border-b border-slate-200 pb-2">
+                                        <span class="text-[9px] font-extrabold text-clinical-700 uppercase tracking-widest">Recommended Requisition Blueprint</span>
+                                        <span id="outputType" class="text-[10px] font-extrabold text-clinical-600 uppercase tracking-wider">Mining Reagents Block</span>
+                                    </div>
+                                    <div class="flex items-baseline justify-between">
+                                        <span class="text-xs text-slate-500 font-semibold">Standard Pack Recommended:</span>
+                                        <span id="outputVolume" class="font-display text-base sm:text-lg font-extrabold text-slate-950">Assay Chemistry Standard Pack</span>
+                                    </div>
+                                    <p id="outputDetails" class="text-xs text-slate-600 leading-relaxed">
+                                        Provides analytical chemical acids, borosilicate beakers, furnaces, safety dustcoats, and gloves needed to process localized geology assay tests.
+                                    </p>
+                                </div>
+
+                                <!-- Contact Submit Call -->
+                                <button onclick="orderCalcedWater()" class="w-full flex items-center justify-center gap-2.5 py-3.5 rounded-xl bg-clinical-600 hover:bg-clinical-700 text-white font-bold text-xs uppercase tracking-wider transition-all shadow-md shadow-clinical-500/10">
+                                    <svg class="w-4.5 h-4.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.637-1.03-5.115-2.903-6.989-1.873-1.873-4.351-2.901-6.986-2.902-5.441 0-9.865 4.421-9.869 9.867-.001 1.745.469 3.447 1.36 4.965l-.973 3.553 3.683-.965zm11.233-7.518c-.288-.144-1.705-.842-1.968-.938-.264-.096-.456-.144-.648.144-.192.288-.744.938-.912 1.128-.168.192-.336.216-.624.072-1.359-.679-2.274-1.213-3.111-2.651-.22-.378.22-.35.631-1.162.064-.132.032-.248-.016-.344-.048-.096-.456-1.096-.624-1.5-.164-.395-.333-.341-.456-.347-.119-.006-.256-.008-.393-.008s-.36.052-.548.256c-.188.204-.72.704-.72 1.716 0 1.012.736 1.988.837 2.124.102.136 1.448 2.21 3.507 3.097.49.211.873.338 1.171.433.493.157.943.134 1.299.081.397-.059 1.706-.697 1.946-1.371.24-.675.24-1.253.168-1.371-.071-.118-.264-.192-.552-.336z"/></svg>
+                                    Generate Standard RFQ Order Code
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SADC Region Metrics Section -->
+        <section id="about" class="py-24 bg-white border-b border-slate-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="max-w-3xl mx-auto text-center mb-16 space-y-4 reveal">
+                    <span class="text-xs font-bold tracking-widest text-brand-600 uppercase font-sans">Corporate Infrastructure</span>
+                    <h2 class="font-display text-3xl md:text-5xl font-extrabold text-slate-950">Active African Footprint</h2>
+                    <p class="text-slate-500 text-sm md:text-base">Meticulously servicing universities, research centers, and large mine sites throughout the SADC region from our central supply depot in Harare.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm reveal">
+                        <div class="w-10 h-10 rounded-xl bg-clinical-50 text-clinical-600 flex items-center justify-center mx-auto mb-4 border border-clinical-100">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                        </div>
+                        <h4 class="font-display text-2xl font-black text-slate-950">SADC Region</h4>
+                        <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-1">Full Delivery Coverage</p>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm reveal">
+                        <div class="w-10 h-10 rounded-xl bg-clinical-50 text-clinical-600 flex items-center justify-center mx-auto mb-4 border border-clinical-100">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+                        </div>
+                        <h4 class="font-display text-2xl font-black text-slate-950">500+ Grade</h4>
+                        <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-1">Reagents & Chemicals</p>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm reveal">
+                        <div class="w-10 h-10 rounded-xl bg-clinical-50 text-clinical-600 flex items-center justify-center mx-auto mb-4 border border-clinical-100">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                        </div>
+                        <h4 class="font-display text-2xl font-black text-slate-950">Triple Cert</h4>
+                        <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-1">ISO Brand Assurances</p>
+                    </div>
+
+                    <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-200/60 shadow-sm reveal">
+                        <div class="w-10 h-10 rounded-xl bg-clinical-50 text-clinical-600 flex items-center justify-center mx-auto mb-4 border border-clinical-100">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5a2 2 0 10-2 2h2zm0 1.5c-1.933 0-3.5 1.567-3.5 3.5s1.567 3.5 3.5 3.5 3.5-1.567 3.5-3.5-1.567-3.5-3.5-3.5z"/></svg>
+                        </div>
+                        <h4 class="font-display text-2xl font-black text-slate-950">24 Hour</h4>
+                        <p class="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-1">Dispatch Capabilities</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQs Section -->
+        <section id="faq" class="py-24 bg-slate-50 border-b border-slate-100">
+            <div class="max-w-4xl mx-auto px-6">
+                
+                <div class="text-center space-y-4 mb-16 reveal">
+                    <span class="text-xs font-bold tracking-widest text-brand-600 uppercase">Information Bureau</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-950">Accredited Procurement FAQs</h2>
+                    <p class="text-slate-500 text-xs sm:text-sm">Technical support answers detailing our regional delivery runs, ISO certifications, and minimum ordering bounds.</p>
+                </div>
+
+                <div class="space-y-4" id="faqAccordion" role="presentation">
+                    
+                    <!-- FAQ Item 1 -->
+                    <div class="lab-card rounded-xl overflow-hidden border border-slate-200 bg-white transition-all reveal">
+                        <button onclick="toggleFaq(0)" 
+                                id="faqBtn-0"
+                                aria-expanded="false"
+                                aria-controls="faqContent-0"
+                                class="w-full p-6 text-left flex justify-between items-center focus:outline-none focus:ring-2 focus:ring-clinical-500">
+                            <span class="font-bold text-xs sm:text-sm md:text-base text-slate-950">What accreditations do your chemical batches carry?</span>
+                            <svg id="faqIcon-0" class="w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div id="faqContent-0" 
+                             role="region"
+                             aria-labelledby="faqBtn-0"
+                             class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <p class="p-6 pt-0 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                                Every analytical chemical and reagent distributed carries Triple ISO Accreditations—specifically conforming to ISO 9001 (Quality Control Matrix), ISO 17025 (Calibration bounds), and ISO 14001 (Safe environmental routing parameters).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="lab-card rounded-xl overflow-hidden border border-slate-200 bg-white transition-all reveal">
+                        <button onclick="toggleFaq(1)" 
+                                id="faqBtn-1"
+                                aria-expanded="false"
+                                aria-controls="faqContent-1"
+                                class="w-full p-6 text-left flex justify-between items-center focus:outline-none focus:ring-2 focus:ring-clinical-500">
+                            <span class="font-bold text-xs sm:text-sm md:text-base text-slate-950">Do you ship mining assays and chemicals to other SADC countries?</span>
+                            <svg id="faqIcon-1" class="w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div id="faqContent-1" 
+                             role="region"
+                             aria-labelledby="faqBtn-1"
+                             class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <p class="p-6 pt-0 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                                Yes. From our central depot hub in Harare, Zimbabwe, we distribute certified laboratory reagents, glasswares, mining assay units, and safety dustcoats to clients across the entire Southern African region, following secure shipping practices.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="lab-card rounded-xl overflow-hidden border border-slate-200 bg-white transition-all reveal">
+                        <button onclick="toggleFaq(2)" 
+                                id="faqBtn-2"
+                                aria-expanded="false"
+                                aria-controls="faqContent-2"
+                                class="w-full p-6 text-left flex justify-between items-center focus:outline-none focus:ring-2 focus:ring-clinical-500">
+                            <span class="font-bold text-xs sm:text-sm md:text-base text-slate-950">Can you furnish specialized beakers and pipettes in custom configurations?</span>
+                            <svg id="faqIcon-2" class="w-5 h-5 text-slate-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </button>
+                        <div id="faqContent-2" 
+                             role="region"
+                             aria-labelledby="faqBtn-2"
+                             class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <p class="p-6 pt-0 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
+                                Yes, our glassware catalog matches ISO 17025 precision standards. We supply specialized quartz volumetric flasks, graduated glass pipettes, chemical cylinders, and borosilicate vessels in standard or customized lab setups.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact & Booking Section -->
+        <section id="contact" class="py-24 bg-white border-t border-slate-100">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                    
+                    <!-- Left: Details -->
+                    <div class="lg:col-span-5 space-y-8 reveal">
+                        <div>
+                            <span class="text-xs font-bold tracking-widest text-brand-600 uppercase">SADC Logistics Hub</span>
+                            <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-950 mt-2">Connect Procurement</h2>
+                            <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                                Reach our management and sales teams to coordinate technical specifications, bulk volume requests, or SADC border logistical clearance protocols.
+                            </p>
+                        </div>
+
+                        <div class="space-y-6">
+                            <!-- Detail 1 -->
+                            <div class="flex gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-clinical-50 flex items-center justify-center text-clinical-600 flex-shrink-0 border border-clinical-100 shadow-sm">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900">Headquarters Depot</h4>
+                                    <p class="text-xs text-slate-600 font-medium">Kwame Nkrumah & Harare Street, Norbet House, Suite 6</p>
+                                    <p class="text-[10px] text-clinical-600 font-extrabold tracking-wider uppercase mt-0.5">Harare, Zimbabwe</p>
+                                </div>
+                            </div>
+
+                            <!-- Detail 2 -->
+                            <div class="flex gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-clinical-50 flex items-center justify-center text-clinical-600 flex-shrink-0 border border-clinical-100 shadow-sm">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900">Ordering Desks</h4>
+                                    <a href="tel:+263788088404" class="block text-xs text-slate-600 hover:text-clinical-600 transition-colors font-semibold">+263 78 808 8404 (Voice / WhatsApp)</a>
+                                    <p class="text-[10px] text-slate-400 font-bold">Harare central office open Mon-Sat</p>
+                                </div>
+                            </div>
+
+                            <!-- Detail 3 -->
+                            <div class="flex gap-4">
+                                <div class="w-11 h-11 rounded-lg bg-clinical-50 flex items-center justify-center text-clinical-600 flex-shrink-0 border border-clinical-100 shadow-sm">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                </div>
+                                <div class="space-y-1">
+                                    <h4 class="text-xs sm:text-sm font-bold text-slate-900">Email & Web Enquiries</h4>
+                                    <a href="mailto:laboratoryinninternational@gmail.com" class="block text-xs text-slate-600 hover:text-clinical-600 transition-colors font-semibold">laboratoryinninternational@gmail.com</a>
+                                    <span class="block text-xs text-slate-400">Response target within 3 hours</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form -->
+                    <div class="lg:col-span-7 reveal">
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)" class="lab-card rounded-2xl p-8 border border-slate-200 bg-slate-50/50 space-y-6">
+                            <h3 class="font-display font-bold text-xl text-slate-900">Procurement Request Sheet</h3>
+                            
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="clientName">Your Name / Title</label>
+                                    <input type="text" id="clientName" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-sm focus:outline-none focus:border-clinical-500 transition-all placeholder-slate-400" placeholder="e.g. Dr. Kudakwashe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="clientPhone">Contact Number</label>
+                                    <input type="tel" id="clientPhone" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-sm focus:outline-none focus:border-clinical-500 transition-all placeholder-slate-400" placeholder="e.g. +263 78...">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="clientLocation">Target Facility Location</label>
+                                    <input type="text" id="clientLocation" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-sm focus:outline-none focus:border-clinical-500 transition-all placeholder-slate-400" placeholder="e.g. Masvingo, Zimbabwe">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="serviceSelect">Accredited Item Class</label>
+                                    <select id="serviceSelect" class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-sm focus:outline-none focus:border-clinical-500 transition-all">
+                                        <option value="Analytical Chemical Reagents">Analytical Chemical Reagents</option>
+                                        <option value="Precision Lab Glassware">Precision Lab Glassware</option>
+                                        <option value="Assays & Ovens Equipment">Assays & Ovens Equipment</option>
+                                        <option value="Protective Clothing (PPE)">Protective Clothing (PPE)</option>
+                                        <option value="Other Scientific Supply">Other Scientific Supply</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2" for="clientMessage">Detailed Request Specs</label>
+                                <textarea id="clientMessage" rows="4" required class="w-full px-4 py-3 bg-white border border-slate-200 rounded-xl text-slate-800 text-sm focus:outline-none focus:border-clinical-500 transition-all placeholder-slate-400" placeholder="Specify chemicals chemical grades, apparatus volume configurations, dustcoat sizes, or target mine assay variables..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-clinical-600 hover:bg-clinical-700 text-white font-bold text-xs uppercase tracking-widest transition-all flex items-center justify-center gap-2 shadow-lg shadow-clinical-500/10">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.001-2.637-1.03-5.115-2.903-6.989-1.873-1.873-4.351-2.901-6.986-2.902-5.441 0-9.865 4.421-9.869 9.867-.001 1.745.469 3.447 1.36 4.965l-.973 3.553 3.683-.965zm11.233-7.518c-.288-.144-1.705-.842-1.968-.938-.264-.096-.456-.144-.648.144-.192.288-.744.938-.912 1.128-.168.192-.336.216-.624.072-1.359-.679-2.274-1.213-3.111-2.651-.22-.378.22-.35.631-1.162.064-.132.032-.248-.016-.344-.048-.096-.456-1.096-.624-1.5-.164-.395-.333-.341-.456-.347-.119-.006-.256-.008-.393-.008s-.36.052-.548.256c-.188.204-.72.704-.72 1.716 0 1.012.736 1.988.837 2.124.102.136 1.448 2.21 3.507 3.097.49.211.873.338 1.171.433.493.157.943.134 1.299.081.397-.059 1.706-.697 1.946-1.371.24-.675.24-1.253.168-1.371-.071-.118-.264-.192-.552-.336z"/></svg>
+                                Submit Request via WhatsApp
+                            </button>
+
+                            <p class="text-[10px] text-slate-500 text-center font-bold">
+                                Form submissions instantly structure and paste itemization requests to our SADC logistics desk.
+                            </p>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Professional Multi-Column Footer -->
+    <footer class="bg-slate-900 border-t border-slate-200 py-16 text-slate-400 text-xs relative z-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12">
+            
+            <!-- Col 1 -->
+            <div class="md:col-span-4 space-y-6">
+                <div class="flex items-center gap-3">
+                    <div class="relative w-10 h-10 flex items-center justify-center">
+                        <svg viewBox="0 0 100 100" class="w-full h-full" aria-hidden="true">
+                            <path d="M 25,60 C 25,72 40,82 55,80 C 72,78 78,66 78,55 L 78,55 C 74,58 68,58 61,58 C 52,58 45,52 45,52 C 45,52 42,58 30,60 Z" fill="#2563eb" opacity="0.4"/>
+                            <path d="M 50,22 L 50,30" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M 43,30 L 57,30" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M 46,30 L 46,45 L 34,68 C 31,74 35,80 42,80 L 58,80 C 65,80 69,74 66,68 L 54,45 L 54,30" fill="none" stroke="#eab308" stroke-width="3.5" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="font-display font-bold text-base tracking-tight text-white">laboratoryinn</span>
+                </div>
+                <p class="leading-relaxed text-slate-400">
+                    Trusted regional distributors supplying mines, schools, polytechnics, and industrial operations throughout Southern Africa with Triple Accredited ISO chemical formulations, quartz glasswares, and robust safety dustcoats.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center hover:bg-clinical-500 hover:text-white transition-colors" aria-label="Facebook">
+                        <svg class="w-4 h-4 fill-current text-slate-300" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-white/5 flex items-center justify-center hover:bg-clinical-500 hover:text-white transition-colors" aria-label="Instagram">
+                        <svg class="w-4 h-4 fill-current text-slate-300" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Col 2 -->
+            <div class="md:col-span-2 space-y-4">
+                <h4 class="font-bold text-white uppercase tracking-widest text-[10px]">Supply Lines</h4>
+                <ul class="space-y-2.5 text-slate-300">
+                    <li><a href="#catalog" class="hover:text-clinical-400 transition-colors">Pure Chemicals</a></li>
+                    <li><a href="#catalog" class="hover:text-clinical-400 transition-colors">Quartz Glassware</a></li>
+                    <li><a href="#catalog" class="hover:text-clinical-400 transition-colors">Assaying Machinery</a></li>
+                    <li><a href="#catalog" class="hover:text-clinical-400 transition-colors">Safety Clothing (PPE)</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3 -->
+            <div class="md:col-span-2 space-y-4">
+                <h4 class="font-bold text-white uppercase tracking-widest text-[10px]">Company</h4>
+                <ul class="space-y-2.5 text-slate-300">
+                    <li><a href="#accreditations" class="hover:text-clinical-400 transition-colors">ISO Accreditations</a></li>
+                    <li><a href="#configurator" class="hover:text-clinical-400 transition-colors">Sizing Tool</a></li>
+                    <li><a href="#contact" class="hover:text-clinical-400 transition-colors">SADC Logistics Hub</a></li>
+                    <li><p class="text-[9px] text-slate-500">Reg: Harare, Zimbabwe</p></li>
+                </ul>
+            </div>
+
+            <!-- Col 4 -->
+            <div class="md:col-span-4 space-y-4">
+                <h4 class="font-bold text-white uppercase tracking-widest text-[10px]">Depot Dispatch Address</h4>
+                <p class="leading-relaxed text-slate-300">
+                    Norbet House, Suite 6<br>
+                    Harare Street & Kwame Nkrumah, Harare, Zimbabwe
+                </p>
+                <div class="space-y-1">
+                    <p class="text-white font-semibold flex items-center gap-1.5">
+                        <span class="w-1.5 h-1.5 rounded-full bg-clinical-400"></span>
+                        +263 78 808 8404
+                    </p>
+                    <p class="text-clinical-400">laboratoryinninternational@gmail.com</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Laboratoryinn Private Limited. All Rights Reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:underline">Privacy Policy</a>
+                <a href="#" class="hover:underline">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla Javascript Logic -->
+    <script>
+        // Header scroll adjustment
+        const header = document.getElementById('mainHeader');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('py-2', 'shadow-xl', 'bg-white/98');
+                header.classList.remove('py-4', 'bg-white/85');
+            } else {
+                header.classList.remove('py-2', 'shadow-xl', 'bg-white/98');
+                header.classList.add('py-4', 'bg-white/85');
+            }
+        });
+
+        // Mobile Menu Toggling
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+        const menuLines = document.querySelectorAll('#menuIcon path');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isExpanded = !mobileMenu.classList.contains('hidden');
+            
+            // Basic SVG Hamburger Animation
+            if (isExpanded) {
+                menuLines[0].setAttribute('d', 'M6 18L18 6');
+                menuLines[1].setAttribute('opacity', '0');
+                menuLines[2].setAttribute('d', 'M6 6l12 12');
+            } else {
+                menuLines[0].setAttribute('d', 'M4 6h16');
+                menuLines[1].setAttribute('opacity', '1');
+                menuLines[2].setAttribute('d', 'M4 18h16');
+            }
+        });
+
+        // Auto-close menu on anchor navigate
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuLines[0].setAttribute('d', 'M4 6h16');
+                menuLines[1].setAttribute('opacity', '1');
+                menuLines[2].setAttribute('d', 'M4 18h16');
+            });
+        });
+
+        // Dynamic Sizing Calculator Logic
+        let calcMode = 'mining';
+
+        function setSector(mode) {
+            calcMode = mode;
+            const btnMining = document.getElementById('btnMining');
+            const btnAcademic = document.getElementById('btnAcademic');
+            const miningPanel = document.getElementById('miningInputPanel');
+            const academicPanel = document.getElementById('academicInputPanel');
+
+            if (mode === 'mining') {
+                btnMining.classList.add('border-clinical-500', 'text-clinical-700', 'bg-clinical-50');
+                btnMining.classList.remove('border-slate-200', 'text-slate-500', 'bg-slate-50');
+                
+                btnAcademic.classList.add('border-slate-200', 'text-slate-500', 'bg-slate-50');
+                btnAcademic.classList.remove('border-clinical-500', 'text-clinical-700', 'bg-clinical-50');
+
+                miningPanel.classList.remove('hidden');
+                academicPanel.classList.add('hidden');
+            } else {
+                btnAcademic.classList.add('border-clinical-500', 'text-clinical-700', 'bg-clinical-50');
+                btnAcademic.classList.remove('border-slate-200', 'text-slate-500', 'bg-slate-50');
+                
+                btnMining.classList.add('border-slate-200', 'text-slate-500', 'bg-slate-50');
+                btnMining.classList.remove('border-clinical-500', 'text-clinical-700', 'bg-clinical-50');
+
+                academicPanel.classList.remove('hidden');
+                miningPanel.classList.add('hidden');
+            }
+            calculate();
+        }
+
+        // Add change event listeners to update dynamic text blocks
+        document.getElementById('miningCapacity').addEventListener('change', calculate);
+        document.getElementById('academicCapacity').addEventListener('change', calculate);
+
+        function calculate() {
+            const outputType = document.getElementById('outputType');
+            const outputVolume = document.getElementById('outputVolume');
+            const outputDetails = document.getElementById('outputDetails');
+
+            if (calcMode === 'mining') {
+                const spec = document.getElementById('miningCapacity').value;
+                outputType.textContent = "Mining & Assay Metallurgy";
+                
+                if (spec.includes("Low")) {
+                    outputVolume.textContent = "Assay Testing Reagent Kit";
+                    outputDetails.textContent = "Tailored for small mineral inspection laboratories. Includes high-purity assay acids, small quartz crucibles, standard borosilicate cylinders, and thick protection aprons.";
+                } else if (spec.includes("Medium")) {
+                    outputVolume.textContent = "Mine Site Assay Standard Kit";
+                    outputDetails.textContent = "Matches requirements of active quarry test labs. Includes medium assay heating ovens, spectrophotometers, volumetric cylinders, and heavy-duty nitrile gloves.";
+                } else {
+                    outputVolume.textContent = "Industrial Refining Core Kit";
+                    outputDetails.textContent = "Comprehensive setup designed for large-scale mineral processing units. Involves high-precision digital balances, high-volume reagent batching, and full-body protective suits.";
+                }
+            } else {
+                const spec = document.getElementById('academicCapacity').value;
+                outputType.textContent = "Academic Science Core";
+                
+                if (spec.includes("Secondary")) {
+                    outputVolume.textContent = "Secondary School Chemistry Kit";
+                    outputDetails.textContent = "Optimized for O-Level & A-Level syllabuses. Includes standard student test tubes, Erlenmeyer flasks, basic safety spectacles, tripod stands, and basic diagnostic indicators.";
+                } else if (spec.includes("Polytechnics")) {
+                    outputVolume.textContent = "Technical College Assaying Pack";
+                    outputDetails.textContent = "Configured for engineering training campuses. Features advanced volumetric pipettes, quartz glassware sets, lab centrifuges, and dustcoats.";
+                } else {
+                    outputVolume.textContent = "Advanced University Research Pack";
+                    outputDetails.textContent = "Our highest scientific configuration for PhD & faculty research centers. Contains ultra-accurate spectrophotometers, chromatography chemicals, and sterilized safety gear.";
+                }
+            }
+        }
+
+        function orderCalcedWater() {
+            let message = "";
+            if (calcMode === 'mining') {
+                const spec = document.getElementById('miningCapacity').value;
+                const kit = document.getElementById('outputVolume').textContent;
+                message = `Hi Laboratoryinn, we used your online procurement configurator for a Mining/Assay setup and would like to request a formal quotation for:
+- Classification: ${spec}
+- Suggested Blueprint: ${kit}`;
+            } else {
+                const spec = document.getElementById('academicCapacity').value;
+                const kit = document.getElementById('outputVolume').textContent;
+                message = `Hi Laboratoryinn, we used your online configurator for our Academic Science labs and would like to request a formal quotation for:
+- Classification: ${spec}
+- Suggested Blueprint: ${kit}`;
+            }
+            window.open(`https://wa.me/263788088404?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // FAQ Toggle
+        function toggleFaq(index) {
+            const content = document.getElementById(`faqContent-${index}`);
+            const icon = document.getElementById(`faqIcon-${index}`);
+            const btn = document.getElementById(`faqBtn-${index}`);
+            
+            const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+            if (!isOpen) {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+                icon.classList.add('text-clinical-600');
+                btn.setAttribute('aria-expanded', 'true');
+            } else {
+                content.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+                icon.classList.remove('text-clinical-600');
+                btn.setAttribute('aria-expanded', 'false');
+            }
+        }
+
+        // Form Submit formatting WhatsApp redirect
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const location = document.getElementById('clientLocation').value;
+            const service = document.getElementById('serviceSelect').value;
+            const msg = document.getElementById('clientMessage').value;
+
+            const structuredMessage = `Hi Laboratoryinn,
+
+An official procurement enquiry has been dispatched from your digital portal:
+- Contact Name: ${name}
+- Phone Number: ${phone}
+- Facility Site: ${location}
+- Accrued Item Class: ${service}
+- Specifications: ${msg}`;
+
+            window.open(`https://wa.me/263788088404?text=${encodeURIComponent(structuredMessage)}`, '_blank');
+        }
+
+        // Scroll Reveal Animations
+        const observerOptions = {
+            root: null,
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.reveal').forEach(el => {
+                observer.observe(el);
+            });
+            calculate(); // Initialize calculation output
+        });
+    </script>
+</body>
+</html>
